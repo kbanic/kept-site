@@ -1,0 +1,12 @@
+:root { --ground: #FBF6EE; --ink: #3B2418; --muted: #8A6F5C; --line: #E8DCCB; --accent: #A9663C; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --ground: #1E1611; --ink: #F3E9DC; --muted: #A8917F; --line: #3A2C22; --accent: #C98458; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 "Figtree", system-ui, -apple-system, sans-serif; padding: 48px 24px 96px; }
+main { max-width: 660px; margin: 0 auto; }
+h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.05; margin: 0 0 8px; }
+h2 { font-size: 22px; margin: 36px 0 8px; letter-spacing: -0.01em; }
+p, li { color: var(--ink); }
+.muted { color: var(--muted); }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+nav { display: flex; gap: 16px; margin-bottom: 40px; }
